@@ -41,6 +41,7 @@ Selected Publications
       <p class="publication-card__authors">Jiawei Chen*, Yinxi Wang*&dagger;, <strong>Zihan Yang*</strong>, Meijun Gao*, Yaowei Liu*, Shuming Zhang*, Zecheng Li, Xiangju Mi, Yuxuan Liu, Runzhong Huang, Tianlin Li, Xun Zhang, Zhengyang Wang, Xu Miao&#9993;, Tong Yang&#9993;.</p>
       <div class="publication-card__meta">
         <span class="publication-tag">arXiv 2026</span>
+        <span class="publication-tag publication-tag--review">Under Review</span>
         <a class="publication-link" href="https://arxiv.org/abs/2610.31762">Paper</a>
       </div>
     </div>
@@ -55,6 +56,8 @@ Selected Publications
       <p class="publication-card__authors">Xuheng Zhang&dagger;, Yiming Zhang&dagger;, Jialin Gao&dagger;, Hao Chen&dagger;, Jiaming Liu&dagger;, Ji Li, Runzhong Huang, Yinxi Wang, Chenyang Gu, <strong>Zihan Yang</strong>, Yaowei Liu, Zhonghao Yan, Ziyu Guo, Renrui Zhang, Peng Jia, Pheng-Ann Heng, Shanghang Zhang&Dagger;.</p>
       <div class="publication-card__meta">
         <span class="publication-tag">arXiv 2026</span>
+        <span class="publication-tag publication-tag--review">Under Review</span>
+        <a class="publication-link" href="https://arxiv.org/abs/2611.14048v1">Paper</a>
       </div>
     </div>
   </article>

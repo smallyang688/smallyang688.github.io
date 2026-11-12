@@ -249,6 +249,12 @@
   border-color: var(--global-base-color);
 }
 
+.publication-tag--review {
+  color: var(--global-text-color);
+  background: transparent;
+  border-color: var(--global-text-color);
+}
+
 .publication-link {
   color: var(--global-link-color);
   background: transparent;
