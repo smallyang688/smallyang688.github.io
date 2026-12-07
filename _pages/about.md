@@ -140,6 +140,14 @@ Selected Awards & Funding
   <article class="award-card">
     <div class="award-card__date">2026</div>
     <div class="award-card__body">
+      <h3 class="award-card__title">Baidu Scholarship（百度奖学金）</h3>
+      <p>top 2% in Zhi Class &amp;&amp; Tong Class</p>
+    </div>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card__date">2026</div>
+    <div class="award-card__body">
       <h3 class="award-card__title award-card__title--highlight">National Scholarship（国家奖学金）</h3>
       <p>Highest honor for undergraduates in China!</p>
     </div>
@@ -167,14 +175,6 @@ Selected Awards & Funding
     <div class="award-card__body">
       <h3 class="award-card__title">Huang Yicong Scholarship</h3>
       <p>top 5% in Zhi Class</p>
-    </div>
-  </article>
-
-  <article class="award-card">
-    <div class="award-card__date">2026</div>
-    <div class="award-card__body">
-      <h3 class="award-card__title award-card__title--highlight">Baidu Scholarship（百度奖学金）</h3>
-      <p>top 2% in Zhi Class &amp;&amp; Tong Class</p>
     </div>
   </article>
 
