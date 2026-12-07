@@ -33,6 +33,21 @@ Selected Publications
 ------
 <div class="publication-list">
   <article class="publication-card">
+    <div class="publication-card__teaser publication-card__teaser--world">
+      <img src="/images/publications/somawam.jpg" alt="SomaWAM teaser">
+    </div>
+    <div class="publication-card__body">
+      <h3 class="publication-card__title">SomaWAM: Learning How the Body Meets the World</h3>
+      <p class="publication-card__authors">Yinxi Wang*, Yiming Zhang*, Jiaming Liu*, Hao Chen*, Zeping Xi, Zean Xi, Yankai Shu, Peiyuan Zhi, <strong>Zihan Yang</strong>, Chenyang Gu, Sixiang Chen, Huajie Tan, Shanghang Zhang&#9993;.</p>
+      <div class="publication-card__meta">
+        <span class="publication-tag">arXiv 2026</span>
+        <span class="publication-tag publication-tag--review">Under Review</span>
+        <a class="publication-link" href="https://arxiv.org/abs/2612.04358">Paper</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="publication-card">
     <div class="publication-card__teaser publication-card__teaser--navigation">
       <img src="/images/publications/representnav.png" alt="RepresentNav teaser">
     </div>
