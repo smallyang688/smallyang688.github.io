@@ -55,8 +55,7 @@ Selected Publications
       <h3 class="publication-card__title">See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space</h3>
       <p class="publication-card__authors">Jiawei Chen*, Yinxi Wang*&dagger;, <strong>Zihan Yang*</strong>, Meijun Gao*, Yaowei Liu*, Shuming Zhang*, Zecheng Li, Xiangju Mi, Yuxuan Liu, Runzhong Huang, Tianlin Li, Xun Zhang, Zhengyang Wang, Xu Miao&#9993;, Tong Yang&#9993;.</p>
       <div class="publication-card__meta">
-        <span class="publication-tag">arXiv 2026</span>
-        <span class="publication-tag publication-tag--review">Under Review</span>
+        <span class="publication-tag">ICLR 2027</span>
         <a class="publication-link" href="https://arxiv.org/abs/2610.31762">Paper</a>
       </div>
     </div>
